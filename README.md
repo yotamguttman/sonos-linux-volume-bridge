@@ -1,5 +1,7 @@
 # Sonos Linux Volume Bridge
 
+**Status: Beta.** Syntax and mock tests pass. The published package still needs a live retest on the original hardware, and compatibility with other setups is unverified.
+
 Use the Linux default output's volume and mute controls to adjust a Sonos speaker, with changes from Sonos reflected locally. Audio follows the HDMI path through a virtual sink and loopback. SoCo controls the speaker over the LAN.
 
 The original setup used Raspberry Pi OS (Debian 13), PipeWire with PulseAudio compatibility and WirePlumber, a TV connected by HDMI, and a Sonos Ray connected to the TV by optical cable. The migration notes record working volume integration and audio after wake. They do not record a separate post-rename bidirectional volume and mute test. The packaged code has mock coverage. Other setups, including native PulseAudio, need hardware testing.
