@@ -37,3 +37,7 @@ Check with `journalctl --user -u sonos-volume.service -b`. Run mocks with `pytho
 ## Uninstall
 
 Run `systemctl --user disable --now sonos-volume.service` before removing the installed unit and script listed above. Run `systemctl --user daemon-reload`. The dedicated virtual environment and local environment file can then be removed. Remove any TV bridge wake hook referring to the removed service.
+
+## License
+
+Copyright (c) 2026 yotamguttman. This project is licensed under the GNU General Public License, version 3 only (GPL-3.0-only). See [LICENSE](LICENSE).
