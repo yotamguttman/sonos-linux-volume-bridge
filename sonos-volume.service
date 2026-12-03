@@ -1,0 +1,15 @@
+[Unit]
+Description=Sonos unified volume control
+After=pipewire-pulse.service wireplumber.service
+Wants=pipewire-pulse.service
+
+[Service]
+EnvironmentFile=%h/.config/sonos-linux-volume-bridge.env
+ExecStart=%h/.local/share/sonos-linux-volume-bridge/venv/bin/python %h/.local/bin/sonos-volume.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+TimeoutStopSec=20
+
+[Install]
+WantedBy=default.target
